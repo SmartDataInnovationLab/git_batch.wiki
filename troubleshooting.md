@@ -1,3 +1,6 @@
+This is a collection of problems the user may or may not encounter while using this software
+
+___
 
 error: `remote: git: 'worktree' ist kein Git-Kommando. Siehe 'git --help'.` after pushing into remote repo
 
@@ -21,3 +24,4 @@ NO_CURL=yes make #use NO_CURL because there is no libcurl4-dev on redhat
 NO_CURL=yes make install
 git --version
 ```
+___
